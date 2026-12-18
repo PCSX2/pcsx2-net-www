@@ -149,6 +149,20 @@ Expressions can contain operators, hexadecimal integer literals, general purpose
 | `<digits>h`  | Hexadecimal (16) |
 | `0x<digits>` | Hexadecimal (16) |
 
+#### Registers & Instruction Fields
+
+| Syntax            | Operation                                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------- |
+| `<register name>` | A MIPS general purpose register, specified by its name.                                                           |
+| `r<index>`        | A MIPS general purpose register, specified by its index.                                                          |
+| `f<index>`        | A MIPS FPU (COP1) register.                                                                                       |
+| `pc`              | The program counter register.                                                                                     |
+| `hi`              | The HI register.                                                                                                  |
+| `lo`              | The LO register.                                                                                                  |
+| `target`          | The address being accessed by the load or store instruction pointed to by the program counter, or zero otherwise. |
+| `load`            | The address being accessed by the load instruction pointed to by the program counter, or zero otherwise.          |
+| `store`           | The address being accessed by the store instruction pointed to by the program counter, or zero otherwise.         |
+
 #### Infix Operators
 
 These operators appear between their two operands e.g. `1+2`.
